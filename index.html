@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thirisha | Student Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION BAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo / Brand -->
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Thiri<span class="logo-accent">sha</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <!-- Hamburger Menu (mobile) -->
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home"         class="nav-link active">Home</a></li>
+        <li><a href="#about"        class="nav-link">About</a></li>
+        <li><a href="#skills"       class="nav-link">Skills</a></li>
+        <li><a href="#education"    class="nav-link">Education</a></li>
+        <li><a href="#projects"     class="nav-link">Projects</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#contact"      class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HOME / HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <!-- Animated background blobs -->
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <div class="hero-container">
+      <!-- Profile Photo -->
+      <div class="hero-image" data-aos="fade-right">
+        <div class="image-wrapper">
+          <div class="image-ring"></div>
+          <!-- Profile photo -->
+          <div class="profile-avatar">
+            <img src="https://static.vecteezy.com/system/resources/previews/043/208/285/large_2x/logo-design-featuring-a-book-as-a-log-symbolizing-a-childrens-book-club-a-clean-and-simple-illustration-of-a-book-as-a-logo-for-a-school-free-vector.jpg" alt="Thirisha" />
+          </div>
+          <!-- Online indicator -->
+          <div class="status-badge"><i class="fas fa-circle"></i> Available for Hire</div>
+        </div>
+      </div>
+
+      <!-- Hero Text Content -->
+      <div class="hero-content" data-aos="fade-left">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Thirisha</h1>
+        <!-- Animated role text -->
+        <div class="hero-role">
+          <span class="role-prefix">I'm a </span>
+          <span class="role-text" id="role-text"></span>
+          <span class="cursor">|</span>
+        </div>
+        <p class="hero-dept">
+          <i class="fas fa-graduation-cap"></i>
+          B.Tech Computer Science & Engineering &nbsp;|&nbsp; XYZ University
+        </p>
+        <p class="hero-intro">
+          Passionate about building scalable web applications and solving complex problems
+          through clean code. Currently in my 3rd year, eager to contribute to real-world projects.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary" download>
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-paper-plane"></i> Hire Me
+          </a>
+        </div>
+
+        <!-- Social Links -->
+        <div class="hero-socials">
+          <a href="https://github.com"   target="_blank" class="social-icon" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="social-icon" title="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:thirisha@email.com" class="social-icon" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="https://twitter.com"  target="_blank" class="social-icon" title="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Down Indicator -->
+    <a href="#about" class="scroll-down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-subtitle">Get to Know Me</p>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: Text Content -->
+        <div class="about-text" data-aos="fade-right">
+          <h3>Who Am I?</h3>
+          <p>
+            I'm <strong>Thirisha</strong>, a third-year B.Tech Computer Science student at XYZ University
+            with a deep passion for full-stack web development and machine learning. I thrive on turning
+            complex problems into elegant, user-friendly digital solutions.
+          </p>
+          <p>
+            When I'm not coding, you'll find me exploring open-source projects, participating in hackathons,
+            or reading about the latest advancements in AI and cloud computing.
+          </p>
+
+          <h3 class="mt-2">Career Objective</h3>
+          <p>
+            To secure a challenging position as a Software Development Engineer in a forward-thinking
+            organization where I can leverage my technical skills, contribute to impactful projects,
+            and continuously grow as a professional. I aim to specialize in cloud-native full-stack
+            development within the next 3 years.
+          </p>
+
+          <h3 class="mt-2">Interests & Strengths</h3>
+          <div class="tags-grid">
+            <span class="tag"><i class="fas fa-code"></i> Web Development</span>
+            <span class="tag"><i class="fas fa-brain"></i> Machine Learning</span>
+            <span class="tag"><i class="fas fa-cloud"></i> Cloud Computing</span>
+            <span class="tag"><i class="fas fa-mobile-alt"></i> UI/UX Design</span>
+            <span class="tag"><i class="fas fa-puzzle-piece"></i> Problem Solving</span>
+            <span class="tag"><i class="fas fa-users"></i> Team Leadership</span>
+            <span class="tag"><i class="fas fa-database"></i> Database Design</span>
+            <span class="tag"><i class="fas fa-shield-alt"></i> Cybersecurity</span>
+          </div>
+        </div>
+
+        <!-- Right: Stats Cards -->
+        <div class="about-stats" data-aos="fade-left">
+          <div class="stat-card glass-card">
+            <i class="fas fa-trophy stat-icon"></i>
+            <h3 class="stat-num" data-target="15">0</h3>
+            <p>Projects Completed</p>
+          </div>
+          <div class="stat-card glass-card">
+            <i class="fas fa-medal stat-icon"></i>
+            <h3 class="stat-num" data-target="8">0</h3>
+            <p>Certificates Earned</p>
+          </div>
+          <div class="stat-card glass-card">
+            <i class="fas fa-code-branch stat-icon"></i>
+            <h3 class="stat-num" data-target="120">0</h3>
+            <p>GitHub Commits</p>
+          </div>
+          <div class="stat-card glass-card">
+            <i class="fas fa-star stat-icon"></i>
+            <h3 class="stat-num" data-target="8">0</h3>
+            <p>CGPA (out of 10)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-subtitle">What I Know</p>
+        <h2 class="section-title">My <span class="accent">Skills</span></h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Technical Skills -->
+        <div class="skills-technical" data-aos="fade-right">
+          <h3 class="skills-category-title">
+            <i class="fas fa-laptop-code"></i> Technical Skills
+          </h3>
+
+          <!-- Each skill bar -->
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>HTML &amp; CSS</span>
+              <span>92%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="92">
+                <div class="skill-glow"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>JavaScript</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="85"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>React.js</span>
+              <span>78%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="78"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Node.js &amp; Express</span>
+              <span>72%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="72"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Python</span>
+              <span>80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="80"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>MySQL &amp; MongoDB</span>
+              <span>75%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="75"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Git &amp; GitHub</span>
+              <span>88%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="88"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Skills + Tools -->
+        <div class="skills-right" data-aos="fade-left">
+          <h3 class="skills-category-title">
+            <i class="fas fa-lightbulb"></i> Soft Skills
+          </h3>
+          <div class="soft-skills-grid">
+            <div class="soft-skill-card glass-card">
+              <i class="fas fa-comments"></i>
+              <span>Communication</span>
+            </div>
+            <div class="soft-skill-card glass-card">
+              <i class="fas fa-users"></i>
+              <span>Teamwork</span>
+            </div>
+            <div class="soft-skill-card glass-card">
+              <i class="fas fa-clock"></i>
+              <span>Time Management</span>
+            </div>
+            <div class="soft-skill-card glass-card">
+              <i class="fas fa-sync-alt"></i>
+              <span>Adaptability</span>
+            </div>
+            <div class="soft-skill-card glass-card">
+              <i class="fas fa-search"></i>
+              <span>Critical Thinking</span>
+            </div>
+            <div class="soft-skill-card glass-card">
+              <i class="fas fa-user-tie"></i>
+              <span>Leadership</span>
+            </div>
+          </div>
+
+          <h3 class="skills-category-title mt-2">
+            <i class="fas fa-tools"></i> Tools &amp; Technologies
+          </h3>
+          <div class="tools-grid">
+            <div class="tool-badge"><i class="fab fa-react"></i> React</div>
+            <div class="tool-badge"><i class="fab fa-node-js"></i> Node.js</div>
+            <div class="tool-badge"><i class="fab fa-python"></i> Python</div>
+            <div class="tool-badge"><i class="fab fa-git-alt"></i> Git</div>
+            <div class="tool-badge"><i class="fab fa-docker"></i> Docker</div>
+            <div class="tool-badge"><i class="fab fa-aws"></i> AWS</div>
+            <div class="tool-badge"><i class="fas fa-fire"></i> Firebase</div>
+            <div class="tool-badge"><i class="fas fa-leaf"></i> MongoDB</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION SECTION ========== -->
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-subtitle">My Academic Journey</p>
+        <h2 class="section-title">Edu<span class="accent">cation</span></h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="timeline">
+
+        <!-- Timeline Item 1 -->
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-dot">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <span class="timeline-badge current">Current</span>
+              <span class="timeline-year">2022 – Present</span>
+            </div>
+            <h3>Bachelor of Technology (B.Tech)</h3>
+            <h4>Computer Science &amp; Engineering</h4>
+            <p class="timeline-institute">
+              <i class="fas fa-university"></i> XYZ University, New Delhi
+            </p>
+            <div class="timeline-details">
+              <span><i class="fas fa-star"></i> CGPA: 8.4 / 10</span>
+              <span><i class="fas fa-calendar"></i> 3rd Year</span>
+            </div>
+            <p class="timeline-desc">
+              Relevant coursework: Data Structures, Algorithms, DBMS, Operating Systems,
+              Computer Networks, Machine Learning, Cloud Computing, Software Engineering.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2 -->
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="timeline-dot">
+            <i class="fas fa-school"></i>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <span class="timeline-badge completed">Completed</span>
+              <span class="timeline-year">2020 – 2022</span>
+            </div>
+            <h3>Higher Secondary Education (12th)</h3>
+            <h4>Physics, Chemistry, Mathematics &amp; Computer Science</h4>
+            <p class="timeline-institute">
+              <i class="fas fa-school"></i> ABC Senior Secondary School, New Delhi
+            </p>
+            <div class="timeline-details">
+              <span><i class="fas fa-star"></i> Percentage: 92.4%</span>
+              <span><i class="fas fa-award"></i> School Topper</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3 -->
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="timeline-dot">
+            <i class="fas fa-book"></i>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <span class="timeline-badge completed">Completed</span>
+              <span class="timeline-year">2018 – 2020</span>
+            </div>
+            <h3>Secondary Education (10th)</h3>
+            <h4>CBSE Board</h4>
+            <p class="timeline-institute">
+              <i class="fas fa-school"></i> ABC Senior Secondary School, New Delhi
+            </p>
+            <div class="timeline-details">
+              <span><i class="fas fa-star"></i> Percentage: 95.2%</span>
+              <span><i class="fas fa-award"></i> District Rank 3</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /timeline -->
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-subtitle">What I've Built</p>
+        <h2 class="section-title">My <span class="accent">Projects</span></h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project Card 1 -->
+        <div class="project-card glass-card" data-aos="fade-up">
+          <div class="project-image">
+            <div class="project-img-placeholder p1">
+              <i class="fas fa-shopping-cart"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a href="#" class="overlay-btn" target="_blank">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-number">01</div>
+            <h3>ShopEase – E-Commerce Platform</h3>
+            <p>
+              A full-stack e-commerce web application featuring product listings, user authentication,
+              shopping cart, payment gateway integration with Razorpay, and an admin dashboard for
+              inventory management.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Razorpay API</span>
+              <span class="tech-tag">JWT Auth</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-image">
+            <div class="project-img-placeholder p2">
+              <i class="fas fa-brain"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a href="#" class="overlay-btn" target="_blank">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-number">02</div>
+            <h3>MindCare – Mental Health Tracker</h3>
+            <p>
+              A web application that helps users track their daily mood, journal entries, and mental
+              wellness metrics. Includes sentiment analysis using Python NLP and personalized
+              recommendations using a machine learning model.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">scikit-learn</span>
+              <span class="tech-tag">SQLite</span>
+              <span class="tech-tag">Chart.js</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-image">
+            <div class="project-img-placeholder p3">
+              <i class="fas fa-tasks"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a href="#" class="overlay-btn" target="_blank">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-number">03</div>
+            <h3>TaskFlow – Project Management Tool</h3>
+            <p>
+              A real-time collaborative project management application with Kanban boards,
+              drag-and-drop task management, team assignments, deadline tracking, and
+              instant notifications via WebSockets.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Firebase</span>
+              <span class="tech-tag">Socket.io</span>
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">Framer Motion</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /projects-grid -->
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATES SECTION ========== -->
+  <section class="section certificates" id="certificates">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-subtitle">My Achievements</p>
+        <h2 class="section-title">Certifi<span class="accent">cates</span></h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="certs-grid">
+
+        <div class="cert-card glass-card" data-aos="zoom-in">
+          <div class="cert-icon"><i class="fab fa-aws"></i></div>
+          <div class="cert-content">
+            <h4>AWS Certified Cloud Practitioner</h4>
+            <p>Amazon Web Services</p>
+            <span class="cert-date"><i class="fas fa-calendar-alt"></i> March 2024</span>
+          </div>
+          <div class="cert-ribbon">Verified</div>
+        </div>
+
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="60">
+          <div class="cert-icon"><i class="fab fa-google"></i></div>
+          <div class="cert-content">
+            <h4>Google Data Analytics Professional</h4>
+            <p>Google / Coursera</p>
+            <span class="cert-date"><i class="fas fa-calendar-alt"></i> January 2024</span>
+          </div>
+          <div class="cert-ribbon">Verified</div>
+        </div>
+
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="120">
+          <div class="cert-icon"><i class="fab fa-react"></i></div>
+          <div class="cert-content">
+            <h4>React – The Complete Guide</h4>
+            <p>Udemy (Maximilian Schwarzmüller)</p>
+            <span class="cert-date"><i class="fas fa-calendar-alt"></i> November 2023</span>
+          </div>
+          <div class="cert-ribbon">Verified</div>
+        </div>
+
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="180">
+          <div class="cert-icon"><i class="fas fa-robot"></i></div>
+          <div class="cert-content">
+            <h4>Machine Learning Specialization</h4>
+            <p>DeepLearning.AI / Coursera</p>
+            <span class="cert-date"><i class="fas fa-calendar-alt"></i> September 2023</span>
+          </div>
+          <div class="cert-ribbon">Verified</div>
+        </div>
+
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="240">
+          <div class="cert-icon"><i class="fab fa-python"></i></div>
+          <div class="cert-content">
+            <h4>Python for Everybody Specialization</h4>
+            <p>University of Michigan / Coursera</p>
+            <span class="cert-date"><i class="fas fa-calendar-alt"></i> June 2023</span>
+          </div>
+          <div class="cert-ribbon">Verified</div>
+        </div>
+
+        <div class="cert-card glass-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
+          <div class="cert-content">
+            <h4>Cybersecurity Fundamentals</h4>
+            <p>IBM SkillsBuild</p>
+            <span class="cert-date"><i class="fas fa-calendar-alt"></i> April 2023</span>
+          </div>
+          <div class="cert-ribbon">Verified</div>
+        </div>
+
+      </div><!-- /certs-grid -->
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-subtitle">Get In Touch</p>
+        <h2 class="section-title">Contact <span class="accent">Me</span></h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left: Contact Info -->
+        <div class="contact-info" data-aos="fade-right">
+          <h3>Let's talk about your project</h3>
+          <p>
+            I'm always open to discussing new opportunities, collaborations, or just
+            having a good tech conversation. Feel free to reach out!
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h5>Email</h5>
+                <a href="mailto:thirisha@email.com">thirisha@email.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+              <div>
+                <h5>Phone</h5>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <h5>LinkedIn</h5>
+                <a href="https://linkedin.com/in/thirisha" target="_blank">linkedin.com/in/thirisha</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <h5>GitHub</h5>
+                <a href="https://github.com/thirisha" target="_blank">github.com/thirisha</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div class="contact-form-wrapper" data-aos="fade-left">
+          <form class="contact-form glass-card" id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="fname" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname" placeholder="Doe" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Discussion" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <!-- Success message (hidden by default) -->
+            <div class="form-success" id="form-success">
+              <i class="fas fa-check-circle"></i> Message sent successfully! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- Footer Brand -->
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>Thiri<span class="logo-accent">sha</span><span class="logo-bracket">/&gt;</span>
+        </a>
+        <p>Building digital experiences that matter.</p>
+      </div>
+
+      <!-- Footer Links -->
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <!-- Footer Socials -->
+      <div class="footer-socials">
+        <a href="https://github.com"   target="_blank" title="GitHub">   <i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com" target="_blank" title="LinkedIn">  <i class="fab fa-linkedin-in"></i></a>
+        <a href="https://twitter.com"  target="_blank" title="Twitter">   <i class="fab fa-twitter"></i></a>
+        <a href="mailto:thirisha@email.com"               title="Email">     <i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <!-- Copyright Bar -->
+    <div class="footer-bottom">
+      <p>&copy; 2024 Thirisha. All rights reserved. Made with <i class="fas fa-heart"></i> and lots of ☕</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
